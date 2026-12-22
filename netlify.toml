@@ -1,0 +1,28 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  external_node_modules = ["nodemailer"]
+
+[[redirects]]
+  from = "/api/health/email"
+  to = "/.netlify/functions/health-email"
+  status = 200
+
+[[redirects]]
+  from = "/api/applications/notify"
+  to = "/.netlify/functions/applications-notify"
+  status = 200
+
+[[redirects]]
+  from = "/api/applications/decision"
+  to = "/.netlify/functions/application-decision"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

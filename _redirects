@@ -1,0 +1,4 @@
+/api/health/email           /.netlify/functions/health-email           200
+/api/applications/notify    /.netlify/functions/applications-notify    200
+/api/applications/decision  /.netlify/functions/application-decision   200
+/*                          /index.html                                200
